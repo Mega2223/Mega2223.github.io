@@ -31,9 +31,25 @@
 	}
 }
 
+
+@keyframes from-nothing {
+	0% {
+		background-color: black;
+		opacity: 0%;
+	}
+	50% {
+		background-color: rgba(0, 128, 128, .9);
+		opacity: 0%;
+	}
+	100% {
+		opacity: 100%;
+	}
+}
+
 body {
 	color: white;
 	background-color: rgba(0, 128, 128, .9);
+	animation: from-nothing 3s forwards;
 }
 
 p, h1{
