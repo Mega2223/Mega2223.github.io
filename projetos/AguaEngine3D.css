@@ -1,0 +1,27 @@
+@keyframes up-down {
+	0% {
+		top: 0;
+		transform: translateY(-5px);
+	}
+
+	50% {
+		transform: translateY(5px);
+	}
+
+	100% {
+		top: 0;
+		transform: translateY(-5px);
+	}
+}
+
+p img{
+	border-left: 20px transparent solid;
+	border-right: 20px transparent solid;
+	border-top: 10px transparent solid;
+	animation: up-down 3s infinite;
+}
+
+p {
+	border-left: 20px transparent solid;
+	border-right: 20px transparent solid;
+}
