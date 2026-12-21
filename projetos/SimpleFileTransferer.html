@@ -6,16 +6,24 @@
     <link rel="stylesheet" href="SimpleFileTransferer.css">
 </head>
 <body>
-	<h1>g</h1>
-	<p>
-		O SFT é um transferidor de arquivos feito em C, ele transfere arquivos por meio de sockets TCP,
-		com um protocolo próprio para identificar e organizar as informações de cada arquivo, podendo
-		então transferir vários arquivos em uma única sessão. É um experimento legal em C, mas não é 
-		muito seguro, recomendo você criptografar seus arquivos antes de mandar eles por aí ;)
-		<br> <br>
-		<video controls width="50%">
+	<div id="the">
+		<h1>SimpleFileTransferer</h1>
+		<p>
+			O SFT é um transferidor de arquivos feito em C, ele transfere arquivos por meio de sockets
+			de conexão TCP,
+			com um protocolo de aplicação próprio para identificar e organizar as informações
+			de cada arquivo, podendo
+			transferir vários arquivos em uma única sessão.
+			É um experimento legal em C, mas não é 
+			muito seguro, recomendo você criptografar seus arquivos antes de mandar eles por aí ;)
+		</p>
+		<p>
+			<br> O SFT opera em dois modos, um sender (que manda o arquivo e sai) e o receiver 
+			(que aceita conexões e recebe os arquivos).
+		</p>
+		<video controls height="100%">
 			<source src="https://github.com/Mega2223/Mega2223.github.io/raw/refs/heads/main/media/SFT.mp4" type="video/mp4"/>
 		</video>
-	</p>
+	</div>
 </body>
 </html>

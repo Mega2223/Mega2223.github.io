@@ -1,0 +1,14 @@
+@font-face {
+    font-family: "Perfect Dos";
+    src: url("../fonts/perfect-dos-font/Perfect DOS VGA 437 Win.ttf");
+}
+
+body {
+	color: blueviolet;
+	font-family: 'Perfect Dos';
+}
+
+#the {
+	/* border: 30px transparent solid; */
+	/* background-color: #050000dd; */
+}
