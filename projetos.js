@@ -40,7 +40,10 @@ function setCurrentPage(index) {
 	currentSelector = selectors[index];
 	
 	currentSelector.classList.add("selected");
-	document.getElementById('titletext').innerHTML = `\<b\>${index}.exe\<b\\\>`;
+	document.getElementById('titletext').innerHTML =
+		`\<img src = "projetos\\${index}.png" width = 26 height = 26 
+			id="titlebar-icon"\\\>\<b\>${index}.exe\<b\\\>`;
+
 
 	projectWindowElement.style.animation = 'none';
 	projectWindowElement.offsetHeight;

@@ -169,6 +169,28 @@ p, h1{
 	width: 100%;
 }
 
+#titlebar-icon{
+	border-right: 15px transparent solid ;
+}
+
+#titletext{
+	/* border-bottom: 12px red solid; */
+	/* border: 1px solid red; */
+	/* vertical-align: text-top; */
+	/* display: table-cell; */
+	/* max-height: 5px; */
+}
+
+img {
+  vertical-align: middle;
+}
+
+#titlebar{
+	display: table-cell; 
+	vertical-align: middle;
+	/* border: 1px solid green; */
+}
+
 iframe{
 	/* height: calc(100% - 6px); */
 	height: 100%;
