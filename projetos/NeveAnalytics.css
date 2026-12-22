@@ -1,0 +1,29 @@
+* {
+	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+	/* TODO: Jetbrains MONO */
+}
+
+#inner {
+	border: 10px transparent solid;
+}
+
+#outer{
+	border-top: 2px black solid;
+	border-left: 2px black solid;
+	border-right: 2px white solid;
+	border-bottom: 2px white solid;
+	background-color: aqua;
+}
+
+#imgs{
+	display: flex;
+  	justify-content: center;
+}
+
+img{
+	width: 40%;
+	border-top: 2px black solid;
+	border-left: 2px black solid;
+	border-right: 2px white solid;
+	border-bottom: 2px white solid;
+}
