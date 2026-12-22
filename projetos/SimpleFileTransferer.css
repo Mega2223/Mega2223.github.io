@@ -6,9 +6,25 @@
 body {
 	color: blueviolet;
 	font-family: 'Perfect Dos';
+	/* background-color: black; */
 }
 
-#the {
-	/* border: 30px transparent solid; */
-	/* background-color: #050000dd; */
+video{
+	width: 100%;
+}
+
+#inner_corner {
+	border-top: 2px black solid;
+	border-left: 2px black solid;
+	border-right: 2px white solid;
+	border-bottom: 2px white solid;
+	background-color: #FEAFD6;
+}
+
+#outer_corner {
+	border: 10px transparent solid;
+}
+
+#content{
+	border: 10px transparent solid;
 }

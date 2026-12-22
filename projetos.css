@@ -145,14 +145,21 @@ p, h1{
 	left: 0;
 	position: absolute;
 	height: 30px;
-	border: #c1c1c1 2px solid;
 	z-index: 1;
+	border-top: 2px black solid;
+	border-left: 2px black solid;
+	border-right: 2px white solid;
+	border-bottom: 2px white solid;
 }
 
 #titlebar p {
 	color: white;
 	font-family: SansSerif8pBold;
 	font-size: 12px;
+}
+
+#outertitlebar {
+	/* border: red 42px solid; */
 }
 
 #programspace{
@@ -163,10 +170,12 @@ p, h1{
 }
 
 iframe{
-	height: calc(100% - 6px);
+	/* height: calc(100% - 6px); */
+	height: 100%;
 	/* z-index: -1; */
 	width: 100%;
 	border: 0;
+	
 }
 
 .selector-entry{
@@ -192,4 +201,8 @@ iframe{
 	top: 0;
 	left: 0;
 	z-index: -2;
+}
+
+#programspace{
+	/* background-color: palevioletred; */
 }
