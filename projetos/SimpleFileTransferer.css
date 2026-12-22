@@ -10,7 +10,7 @@ body {
 }
 
 video{
-	width: 100%;
+	width: calc(100% - 20px);
 }
 
 #inner_corner {
@@ -27,4 +27,6 @@ video{
 
 #content{
 	border: 10px transparent solid;
+	overflow-y: scroll;
+	height: 90vh;
 }
